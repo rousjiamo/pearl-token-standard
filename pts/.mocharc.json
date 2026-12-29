@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/mocharc.json",
+  "require": "tsx",
+  "extensions": ["ts"],
+  "spec": ["./tests/**/*.test.ts"],
+  "package": "./package.json",
+  "reporter": "spec",
+  "ui": "bdd",
+  "timeout": 100000,
+  "watch-files": ["./tests/**/*.test.ts"]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pearl-token-standard",
+  "private": true,
+  "workspaces": [
+    "pts"
+  ],
+  "scripts": {
+    "postinstall": "patch-package",
+    "bootstrap:stubs": "node scripts/bootstrap-stubs.mjs",
+    "compile:sdk": "npm run bootstrap:stubs && npm run compile -w pts",
+    "build:sdk": "npm run build -w pts",
+    "test:sdk": "npm test -w pts",
+    "gate:hex": "node scripts/hex-gate.mjs",
+    "gate": "npm run compile:sdk && npm run build:sdk && npm run gate:hex"
+  },
+  "devDependencies": {
+    "patch-package": "8.0.1"
+  },
+  "overrides": {
+    "@scrypt-inc/scrypt-ts-btc": {
+      "@cmdcode/tapscript": "1.4.6"
+    }
+  },
+  "description": "Pearl Token Standard contracts and TypeScript SDK (@pearl/cat-sdk).",
+  "license": "MIT"
+}

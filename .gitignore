@@ -1,0 +1,12 @@
+node_modules/
+pts/node_modules/
+.pearlswap-cli/
+pts/scrypt.index.json
+pts/dist/
+pts/artifacts/
+*.log
+.DS_Store
+
+# Never commit local environment secret files
+.env
+.env.*

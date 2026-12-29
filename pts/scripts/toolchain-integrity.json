@@ -1,0 +1,20 @@
+{
+  "cli": {
+    "name": "@scrypt-inc/cli-btc",
+    "version": "1.0.4",
+    "resolved": "https://registry.npmjs.org/@scrypt-inc/cli-btc/-/cli-btc-1.0.4.tgz",
+    "integrity": "sha512-DMkl8FmTimY1BNZtepNJVhry3DdSb/46mrOcXiQuk6w85hwclzwUe8s8oACfR9K7kVTq30yhh9pcPlidl6yf2A==",
+    "installSha256": "907347a26b2733c16fd688f499eff781d739af90063c12b187a62ca41f91905f",
+    "packageSha256": "0cf33798af585ffb72e33e338c9084760c5096f57ac20630796369284a917a83"
+  },
+  "scryptc": {
+    "version": "1.20.0+commit.693498a",
+    "release": "v1.20.0",
+    "artifacts": {
+      "macOS-x86_64": "a9590c1cd206e14cdbb76ad2984a94298ab3b0a719e8bcbf4d49582dc5bc4dd5",
+      "Linux-x86_64": "e5e8fa95f0bf4a3ea809dd74b7dcac5b4dbb3a0edb458b469ec1a7dfbb04c4fa",
+      "Linux-aarch64": "c4ca0357cf50e872711f13bdbcc335f6b6fc7cfbbf0e92c93f0e13cf53408ed6",
+      "Windows-AMD64.exe": "faa96862aafe95a0d24c9d52df0747dfe5d6fb304979c0b8bc814746953ac9c6"
+    }
+  }
+}

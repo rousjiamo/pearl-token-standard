@@ -1,0 +1,14 @@
+{
+  "comment": "pts artifacts lockingScript-hex sha256 baseline: owner-index, minter-input, output-value and owner-encoding checks in CAT20/CAT721 tokens, guards and minters.",
+  "entries": {
+    "pts/artifacts/cat20/cat20.json": "eeff2a8a4fbccc9fdba95ee5952a3b1ac04080014639ba687143d12be4fe8f63",
+    "pts/artifacts/cat20/cat20Guard1TokenType.json": "d8d26228feba6bd4f893050909d8c1b73d97d47b9b3acef968b7a58919eee89c",
+    "pts/artifacts/cat20/cat20Guard2TokenTypes.json": "5497700bd2cd239193a393d6bc8e7b815f5c706b923e98a11da53e1eebefde2f",
+    "pts/artifacts/cat20/minters/cat20ClosedMinter.json": "32a898a71faf3ca5c99963597b01925c82f2474bd13c1fa64efe5fedbc23f41f",
+    "pts/artifacts/cat20/minters/cat20OpenMinter.json": "1fa49da9917cc1ed45121048911d09b2f3e2155968bd2e18162bec5d42e384a7",
+    "pts/artifacts/cat721/cat721.json": "11593c52ce7e6a1e7735ac1a2aedd765a784e33acfbcb9922923740fb7e8db42",
+    "pts/artifacts/cat721/cat721Guard.json": "0037dd7184bd49e34549dc63f9331deaecea573c264205f87e5e2211a1dcffc9",
+    "pts/artifacts/cat721/minters/cat721ClosedMinter.json": "c3908672040db83489eb0ef87232533516658d74b65237e64d6b384f6df46db5",
+    "pts/artifacts/cat721/minters/cat721OpenMinter.json": "4dbd9999f465029a9b3466245b952d7c29598c64dbb0d3d1fa8ceed2a964ad1a"
+  }
+}
